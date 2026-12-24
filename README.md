@@ -40,7 +40,7 @@ Fill the first four in `assets/js/config.js`:
 
    Optimise the campaigns for `Lead`, and move to `Schedule` once you're getting 50+ a week.
 5. **Thank-you redirect**: in GHL, open the calendar → Calendar Settings → Form/Confirmation → **Redirect to URL** → `https://YOUR-DOMAIN/thank-you.html`.
-6. **Case study screenshots** (optional): the results section works without them. To use a real profile screenshot, replace the contents of a `.case-media` box in `index.html` with an `<img>`.
+6. **Client results**: screenshots and follower counts were taken from the public profiles on 24 December 2026. To refresh them, replace the images in `assets/img/results/` and update the numbers in `index.html`.
 
 ## Needs Sarthak's OK before launch
 - Permission to name Sagar, Hina, Akash and Jasmeet and show their numbers.
