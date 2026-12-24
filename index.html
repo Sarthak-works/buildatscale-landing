@@ -7,7 +7,9 @@
 <meta name="description" content="We build personal brands for founders that bring in consistent inbound leads in under 180 days. You give us 5 hours a week, we handle everything else.">
 <meta property="og:title" content="BuildAtScale | Personal brands for founders">
 <meta property="og:description" content="Consistent inbound leads from Instagram in under 180 days, without running ads or editing a single video yourself.">
-<meta property="og:image" content="assets/img/logo-original.png">
+<meta property="og:image" content="https://growth.buildatscale.com/assets/img/logo-original.png">
+<meta property="og:url" content="https://growth.buildatscale.com/">
+<link rel="canonical" href="https://growth.buildatscale.com/">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,33 +28,30 @@
 
 <!-- ============ HERO + VSL ============ -->
 <div class="hero wrap">
-  <span class="eyebrow"><i></i>Done-for-you personal branding on Instagram</span>
+  <span class="eyebrow"><i></i>Done-for-you Instagram branding</span>
   <h1>We build personal brands for founders that bring in <span class="hl">consistent inbound leads</span> in under 180 days</h1>
   <p class="sub">You won't run ads, buy followers or edit a single video. All we need is 5 hours a week from you, and we come to your office for the shoot.</p>
 
-  <div class="vsl">
+  <div class="cta-block">
+    <a href="#apply" class="btn" data-open-form>Book your free strategy call <span class="arr">→</span></a>
+    <div class="micro"><span>Takes under a minute</span><span>Free 30 minute call</span><span>No obligation</span></div>
+  </div>
+
+  <!-- Hidden until VSL_EMBED_URL is set in assets/js/config.js -->
+  <div class="vsl" id="vsl" hidden>
     <span class="vsl-tag">Watch this <b>first</b></span>
     <div class="vsl-frame" id="vsl-frame">
-      <!-- VSL: add the embed url in assets/js/config.js (VSL_EMBED_URL). This placeholder shows until you do. -->
-      <div class="vsl-placeholder">
-        <div class="play"><svg width="30" height="34" viewBox="0 0 30 34"><path d="M0 0l30 17L0 34z" fill="#0E0E0E"/></svg></div>
-        <p>Your VSL plays here</p>
-      </div>
     </div>
     <p class="sound">🔊 Turn your sound on</p>
   </div>
 
-  <div class="cta-block">
-    <a href="#apply" class="btn" data-open-form>Book your free brand strategy call <span class="arr">→</span></a>
-    <div class="micro"><span>Takes under a minute</span><span>Free 30 minute call</span><span>No obligation</span></div>
-  </div>
 </div>
 
 <!-- ============ WHAT YOU'LL LEARN ============ -->
 <section>
   <div class="wrap">
     <div class="section-head">
-      <h2>In this video you'll see</h2>
+      <h2 id="learn-title">What we'll walk you through on the call</h2>
     </div>
     <ul class="learn">
       <li><span class="num">1</span><span>Why the founders who are respected offline still lose deals to people who look bigger on Instagram, and why buyers check your profile before they ever get on a call.</span></li>
@@ -67,83 +66,69 @@
 </section>
 
 <!-- ============ RESULTS / CASE STUDIES ============ -->
-<!-- Client names, handles and numbers are from Sarthak's onboarding form. Replace @handle and the niche placeholders, and tweak each story line if Sarthak wants. Get each client's OK before going live.
-     To add a screenshot: save it as the file name shown in the grey box (e.g. assets/img/case-sagar.jpg). -->
+<!-- Client numbers come from Sarthak's onboarding form.
+     To use a real profile screenshot, replace everything inside a .case-media box with
+     <img src="assets/img/your-file.jpg" alt="@handle on Instagram"> -->
 <section class="section-soft" id="results">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow"><i></i>Client results</span>
-      <h2 style="margin-top:16px">Founders we've built from scratch</h2>
+      <h2 style="margin-top:16px">What this looks like for real clients</h2>
       <p>Every number here is real followers, grown organically with content.</p>
     </div>
 
-    <div class="stats">
-      <div class="stat"><b>1.19L</b><span>Sagar, from zero</span></div>
-      <div class="stat"><b>1.77L</b><span>Hina, from 2,500</span></div>
-      <div class="stat"><b>85K</b><span>Akash, from zero</span></div>
-      <div class="stat"><b>30K</b><span>Jasmeet, in 7 months</span></div>
+    <div class="cases">
+      <article class="case">
+        <div class="case-media">
+          <div class="who"><span class="ava">S</span><span><b>@sagarpreneur</b><small>Business and entrepreneurship</small></span></div>
+          <div class="big">1,19,000</div>
+          <div class="from">followers, from 0 in August 2025</div>
+        </div>
+        <div class="case-text">
+          <h3>From a brand new account to 1,19,000 followers</h3>
+          <p>Sagar's account started from zero. Trial Reels showed us which ideas strangers cared about, and those are the ones that went on the main grid.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-media">
+          <div class="who"><span class="ava">H</span><span><b>@careerwithhina</b><small>Career counselling</small></span></div>
+          <div class="big">1,77,000</div>
+          <div class="from">followers, from 2,500 in March 2024</div>
+        </div>
+        <div class="case-text">
+          <h3>From 2,500 followers to an audience of 1,77,000</h3>
+          <p>Hina already had the expertise. What the account needed was a steady rhythm of content made for people who had never come across it before.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-media">
+          <div class="who"><span class="ava">A</span><span><b>@growth_akash</b><small>Business growth</small></span></div>
+          <div class="big">85,000</div>
+          <div class="from">followers, from 0 in February 2025</div>
+        </div>
+        <div class="case-text">
+          <h3>From no presence at all to 85,000 followers</h3>
+          <p>Akash started with an empty profile. Anyone who looks it up before a call today finds 85,000 people already following.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-media">
+          <div class="who"><span class="ava">J</span><span><b>@jasmeetchandhok.ai</b><small>AI education</small></span></div>
+          <div class="big">30,000</div>
+          <div class="from">followers in 7 months, 10,000 of them by month 3</div>
+        </div>
+        <div class="case-text">
+          <h3>Inbound leads in the very first month</h3>
+          <p>Jasmeet's first leads came in month one, long before the account was big, because the content spoke to buyers from day one.</p>
+        </div>
+      </article>
     </div>
 
-    <div class="cases" style="margin-top:28px">
-
-      <article class="case">
-        <div class="case-media">
-          <img src="assets/img/case-sagar.jpg" alt="Sagar's Instagram profile" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">
-          <div class="ph"><strong>Add profile screenshot</strong>Save it as assets/img/case-sagar.jpg</div>
-        </div>
-        <div>
-          <span class="case-tag">@sagarpreneur · since Aug 2025</span>
-          <h3>From a brand new account to 1,19,000 real followers</h3>
-          <p>We started Sagar's account from zero in August 2025 and built it the same way we build every client's: a weekly shoot, scripts written around what his buyers ask, and Trial Reels deciding which ideas deserved the main grid.</p>
-          <div class="jump"><span class="from">0</span><span class="arrow">→</span><span class="to">1,19,000</span></div>
-          <p class="jump-note">real followers, grown organically</p>
-          <a href="#apply" class="btn" data-open-form>I want results like this <span class="arr">→</span></a>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-media">
-          <img src="assets/img/case-hina.jpg" alt="Hina's Instagram profile" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">
-          <div class="ph"><strong>Add profile screenshot</strong>Save it as assets/img/case-hina.jpg</div>
-        </div>
-        <div>
-          <span class="case-tag">@handle · add Hina's niche</span>
-          <h3>From 2,500 followers to an audience of 1,77,000</h3>
-          <p>Hina came to us with 2,500 followers. What the account needed was a steady rhythm of content made for people who had never heard of her, and once that was in place it kept compounding.</p>
-          <div class="jump"><span class="from">2,500</span><span class="arrow">→</span><span class="to">1,77,000</span></div>
-          <p class="jump-note">real followers, grown organically</p>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-media">
-          <img src="assets/img/case-akash.jpg" alt="Akash's Instagram profile" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">
-          <div class="ph"><strong>Add profile screenshot</strong>Save it as assets/img/case-akash.jpg</div>
-        </div>
-        <div>
-          <span class="case-tag">@handle · add Akash's niche</span>
-          <h3>From no presence at all to 85,000 followers</h3>
-          <p>Akash started with no account to speak of. Today anyone who looks him up before a call finds 85,000 people already following his work.</p>
-          <div class="jump"><span class="from">0</span><span class="arrow">→</span><span class="to">85,000</span></div>
-          <p class="jump-note">real followers, grown organically</p>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-media">
-          <img src="assets/img/case-jasmeet.jpg" alt="Jasmeet's Instagram profile" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">
-          <div class="ph"><strong>Add profile screenshot</strong>Save it as assets/img/case-jasmeet.jpg</div>
-        </div>
-        <div>
-          <span class="case-tag">@handle · add Jasmeet's niche</span>
-          <h3>Leads in the very first month, 10,000 followers by month three</h3>
-          <p>Jasmeet didn't have to wait for the big numbers before it started paying off. The first inbound leads came in month one, 10,000 followers by month three, and 30,000 by month seven.</p>
-          <div class="jump"><span class="from">0</span><span class="arrow">→</span><span class="to">30,000</span></div>
-          <p class="jump-note">in 7 months, with leads from month 1</p>
-          <a href="#apply" class="btn" data-open-form>Book my strategy call <span class="arr">→</span></a>
-        </div>
-      </article>
-
+    <div class="cta-block">
+      <a href="#apply" class="btn" data-open-form>I want results like this <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -194,7 +179,7 @@
       <li><span class="tick">✓</span><span>We've built accounts from zero to over 1,00,000 followers, so we know what the first 180 days need to look like.</span></li>
     </ul>
     <div class="cta-block">
-      <a href="#apply" class="btn" data-open-form>Book your free brand strategy call <span class="arr">→</span></a>
+      <a href="#apply" class="btn" data-open-form>Book your free strategy call <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -268,7 +253,7 @@
     <h2>In 180 days, the people checking your profile could already be <span class="hl">ready to buy</span></h2>
     <p>Book a free strategy call and we'll show you exactly what your first 90 days of content would look like.</p>
     <div class="cta-block">
-      <a href="#apply" class="btn" data-open-form>Book your free brand strategy call <span class="arr">→</span></a>
+      <a href="#apply" class="btn" data-open-form>Book your free strategy call <span class="arr">→</span></a>
       <div class="micro"><span>Takes under a minute</span><span>No obligation</span></div>
     </div>
   </div>

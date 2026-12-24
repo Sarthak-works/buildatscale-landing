@@ -26,6 +26,8 @@
   /* ---------- VSL ---------- */
   var vsl = document.getElementById("vsl-frame");
   if (vsl && C.VSL_EMBED_URL) {
+    document.getElementById("vsl").hidden = false;
+    document.getElementById("learn-title").textContent = "In this video you'll see";
     vsl.innerHTML = '<iframe src="' + C.VSL_EMBED_URL + '" title="BuildAtScale video" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>';
   }
 

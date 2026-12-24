@@ -21,7 +21,7 @@ Upload the **whole folder** as it is. It works on Netlify (drag and drop), Verce
 
 Fill the first four in `assets/js/config.js`:
 
-1. **VSL_EMBED_URL**: the embed URL for the video, from YouTube (unlisted), Vimeo, Wistia or Loom. It replaces the placeholder automatically.
+1. **VSL_EMBED_URL**: the embed URL for the video, from YouTube (unlisted), Vimeo, Wistia or Loom. The video block stays hidden until this is set, then appears automatically.
 2. **GHL_WEBHOOK_URL**: ✅ **already connected** to the BuildAtScale inbound webhook. Each popup submission is sent as JSON with these fields:
    - from the form: `first_name`, `last_name`, `full_name`, `email`, `phone` (e.g. `+919876543210`), `country_code`, `phone_number` (exactly as typed), `instagram`, `business_type`, `monthly_revenue`
    - tracking: `form_name`, `source_page`, `landing_url`, `referrer`, `submitted_at`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `fbclid`
@@ -40,7 +40,7 @@ Fill the first four in `assets/js/config.js`:
 
    Optimise the campaigns for `Lead`, and move to `Schedule` once you're getting 50+ a week.
 5. **Thank-you redirect**: in GHL, open the calendar → Calendar Settings → Form/Confirmation → **Redirect to URL** → `https://YOUR-DOMAIN/thank-you.html`.
-6. **Case study screenshots**: save them in `assets/img/` as `case-sagar.jpg`, `case-hina.jpg`, `case-akash.jpg` and `case-jasmeet.jpg`. They appear automatically. In `index.html`, also replace the `@handle` and the "add ... niche" placeholders.
+6. **Case study screenshots** (optional): the results section works without them. To use a real profile screenshot, replace the contents of a `.case-media` box in `index.html` with an `<img>`.
 
 ## Needs Sarthak's OK before launch
 - Permission to name Sagar, Hina, Akash and Jasmeet and show their numbers.
